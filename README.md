@@ -1,23 +1,15 @@
-# Omny
+# Архив сборок Omny
 
-Omny собирает метрики и журналы с серверов, хранит историю и помогает находить причины сбоев.
+Новые версии выходят в [OmnyVision/Omny](https://github.com/OmnyVision/Omny). Оттуда можно скачать готовые сборки для Linux x86-64, пакеты Docker Compose и Helm, а также исходный код.
 
-[Скачать последний стабильный релиз](https://github.com/OmnyVision/Omny-Releases/releases/latest) · [Все версии](https://github.com/OmnyVision/Omny-Releases/releases) · [Подать заявку на участие](https://github.com/OmnyVision/Omny-Releases/issues/new?template=contributor.yml)
+**[Скачать последнюю стабильную версию](https://github.com/OmnyVision/Omny/releases/latest)** · [Все версии](https://github.com/OmnyVision/Omny/releases) · [Документация](https://omnyvision.ru/docs/)
 
-## Какой файл выбрать
+## Версия v0.2.0
 
-| Файл в разделе Assets | Назначение |
-| --- | --- |
-| `omny-agent-<версия>-linux-amd64` | Агент для Linux x86-64 без Docker |
-| `omny-<компонент>-<версия>-linux-amd64.tar.gz` | Образ компонента для загрузки через `docker load -i <файл>` |
-| `SHA256SUMS.txt` | Контрольные суммы файлов этого выпуска |
+[Прежние ссылки на файлы v0.2.0](https://github.com/OmnyVision/Omny-Releases/releases/tag/v0.2.0) остаются действительными. Для проверки используйте файл `SHA256SUMS.txt` с той же страницы, где скачали сборку. В [основном выпуске v0.2.0](https://github.com/OmnyVision/Omny/releases/tag/v0.2.0) есть дополнительные пакеты, поэтому списки контрольных сумм различаются.
 
-Скачайте нужные файлы и `SHA256SUMS.txt` из одной версии в отдельную папку. В Linux откройте эту папку и выполните `sha256sum --check --ignore-missing SHA256SUMS.txt`. Убедитесь, что для каждого скачанного файла появилась отметка `OK`.
+[Исходный код v0.2.0](https://github.com/OmnyVision/Omny/tree/v0.2.0) находится в основном репозитории. Автоматические архивы **Source code** на странице зеркала содержат только файлы зеркала.
 
-Архивы **Source code**, которые добавляет GitHub, содержат только материалы этого публичного репозитория. Сборки Omny находятся в разделе **Assets**.
+## Участие в проекте
 
-## Хотите стать контрибьютором?
-
-[Оставьте заявку на GitHub](https://github.com/OmnyVision/Omny-Releases/issues/new?template=contributor.yml). Расскажите, что хотите улучшить в Omny и с какой задачи готовы начать. Заявка видна всем. Не публикуйте личные контакты, ключи или данные своей инфраструктуры.
-
-Команда рассматривает заявки вручную. После приглашения можно открыть [репозиторий проекта Omny](https://github.com/OmnyVision/Omny). До получения доступа GitHub может показать страницу 404.
+Код Omny открыт. Чтобы предложить изменение, прочитайте [руководство для участников](https://github.com/OmnyVision/Omny/blob/main/CONTRIBUTING.md) и откройте Pull Request в основном репозитории. Ошибки и предложения принимаем в [Issues](https://github.com/OmnyVision/Omny/issues). О возможной уязвимости сообщите [приватно](https://github.com/OmnyVision/Omny/blob/main/SECURITY.md).
